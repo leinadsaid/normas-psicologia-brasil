@@ -1,0 +1,29 @@
+{
+  "id": "psicologo-terapeuta-psicanalista",
+  "titulo": "Psicólogo, terapeuta e psicanalista sem formação em Psicologia",
+  "pergunta": "Terapeuta ou psicanalista só com curso, sem graduação em Psicologia, pode clinicar?",
+  "resposta_clara": "Pode atuar como terapeuta ou psicanalista, porque psicoterapia e psicanálise não são atividades privativas do psicólogo na legislação brasileira atual e não têm conselho próprio de fiscalização. O limite é claro: não pode se apresentar como psicóloga ou psicólogo sem graduação e registro ativo no CRP, não pode usar título protegido, não pode aplicar teste psicológico nem fazer avaliação psicológica, diagnóstico psicológico e documento psicológico, que são funções privativas. Curso livre de psicanálise ou terapia não vira diploma de Psicologia nem autoriza CRP. Para a clínica, a diferença prática é responsabilidade, fiscalização, ética do Sistema Conselhos, documentos válidos e confiança do paciente. Conferir registro no Cadastro Nacional do CFP é o jeito de saber se quem atende é psicóloga habilitada.",
+  "normas": [
+    "lei-4119-1962",
+    "lei-5766-1971",
+    "cfp-13-2022",
+    "cfp-31-2022"
+  ],
+  "artigos": [
+    "Lei 4.119/1962 artigo 13, funções privativas do Psicólogo",
+    "Lei 5.766/1971, inscrição obrigatória no CRP",
+    "Resolução CFP 13/2022, psicoterapia por psicóloga e psicólogo",
+    "Resolução CFP 31/2022, avaliação psicológica e SATEPSI"
+  ],
+  "sinonimos": [
+    "diferença psicólogo terapeuta",
+    "terapeuta sem formação",
+    "psicanalista sem psicologia",
+    "só curso pode clinicar",
+    "terapeuta pode atender",
+    "psicoterapia é privativa",
+    "exercício ilegal psicologia",
+    "como saber se é psicólogo"
+  ],
+  "ultima_conferencia": "2026-12-18"
+}

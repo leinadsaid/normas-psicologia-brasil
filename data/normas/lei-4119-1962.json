@@ -1,0 +1,27 @@
+{
+  "id": "lei-4119-1962",
+  "orgao": "Brasil",
+  "tipo": "Lei",
+  "numero": "4.119",
+  "ano": 1962,
+  "titulo": "Formação e profissão de Psicólogo",
+  "tema": "Profissão regulamentada",
+  "situacao": "vigente",
+  "vigencia_desde": "1962-08-27",
+  "revoga": [],
+  "revogada_por": null,
+  "resumo": "Dispõe sobre os cursos de formação em Psicologia e regula a profissão de Psicólogo.",
+  "pontos": [
+    "Diploma de Psicólogo confere direito de exercer a profissão",
+    "Função privativa: uso de métodos e técnicas psicológicas para diagnóstico psicológico, orientação e seleção profissional, orientação psicopedagógica e solução de problemas de ajustamento",
+    "Psicoterapia e psicanálise não aparecem como função privativa nesta lei"
+  ],
+  "perguntas": [
+    "diferença entre psicólogo e terapeuta",
+    "terapeuta sem formação pode clinicar",
+    "psicanalista precisa ser psicólogo",
+    "o que é privativo do psicólogo"
+  ],
+  "fonte_oficial": "https://www.planalto.gov.br/ccivil_03/leis/l4119.htm",
+  "ultima_conferencia": "2026-12-18"
+}

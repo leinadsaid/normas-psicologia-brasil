@@ -1,7 +1,15 @@
 {
   "gerado_em": "2026-12-18",
-  "total": 10,
+  "total": 13,
   "normas": [
+    {
+      "id": "cfp-01-2009",
+      "titulo": "Registro documental e prontuário",
+      "orgao": "CFP",
+      "ano": 2009,
+      "tema": "Prontuário",
+      "situacao": "vigente"
+    },
     {
       "id": "cfp-010-2005",
       "titulo": "Código de Ética Profissional do Psicólogo",
@@ -11,12 +19,12 @@
       "situacao": "vigente"
     },
     {
-      "id": "cfp-01-2009",
-      "titulo": "Registro documental e prontuário",
+      "id": "cfp-04-2020",
+      "titulo": "Serviços psicológicos por meios de tecnologia na pandemia",
       "orgao": "CFP",
-      "ano": 2009,
-      "tema": "Prontuário",
-      "situacao": "vigente"
+      "ano": 2020,
+      "tema": "Atendimento online",
+      "situacao": "revogada"
     },
     {
       "id": "cfp-06-2019",
@@ -35,11 +43,19 @@
       "situacao": "vigente"
     },
     {
-      "id": "cfp-31-2022",
-      "titulo": "Avaliação psicológica e SATEPSI",
+      "id": "cfp-11-2018",
+      "titulo": "Serviços por tecnologias da informação e da comunicação",
       "orgao": "CFP",
-      "ano": 2022,
-      "tema": "Avaliação psicológica",
+      "ano": 2018,
+      "tema": "Atendimento online",
+      "situacao": "revogada"
+    },
+    {
+      "id": "cfp-11-2019",
+      "titulo": "Código de Processamento Disciplinar",
+      "orgao": "CFP",
+      "ano": 2019,
+      "tema": "Processo disciplinar",
       "situacao": "vigente"
     },
     {
@@ -51,11 +67,11 @@
       "situacao": "vigente"
     },
     {
-      "id": "cfp-11-2019",
-      "titulo": "Código de Processamento Disciplinar",
+      "id": "cfp-31-2022",
+      "titulo": "Avaliação psicológica e SATEPSI",
       "orgao": "CFP",
-      "ano": 2019,
-      "tema": "Processo disciplinar",
+      "ano": 2022,
+      "tema": "Avaliação psicológica",
       "situacao": "vigente"
     },
     {
@@ -67,20 +83,28 @@
       "situacao": "vigente"
     },
     {
-      "id": "cfp-11-2018",
-      "titulo": "Serviços por tecnologias da informação e da comunicação",
-      "orgao": "CFP",
-      "ano": 2018,
-      "tema": "Atendimento online",
-      "situacao": "revogada"
+      "id": "lei-12514-2011",
+      "titulo": "Anuidades dos conselhos profissionais",
+      "orgao": "Brasil",
+      "ano": 2011,
+      "tema": "Anuidade",
+      "situacao": "vigente"
     },
     {
-      "id": "cfp-04-2020",
-      "titulo": "Serviços psicológicos por meios de tecnologia na pandemia",
-      "orgao": "CFP",
-      "ano": 2020,
-      "tema": "Atendimento online",
-      "situacao": "revogada"
+      "id": "lei-4119-1962",
+      "titulo": "Formação e profissão de Psicólogo",
+      "orgao": "Brasil",
+      "ano": 1962,
+      "tema": "Profissão regulamentada",
+      "situacao": "vigente"
+    },
+    {
+      "id": "lei-5766-1971",
+      "titulo": "Conselhos Federal e Regionais de Psicologia",
+      "orgao": "Brasil",
+      "ano": 1971,
+      "tema": "Registro profissional",
+      "situacao": "vigente"
     }
   ]
 }

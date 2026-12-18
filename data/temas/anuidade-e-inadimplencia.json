@@ -1,0 +1,28 @@
+{
+  "id": "anuidade-e-inadimplencia",
+  "titulo": "Anuidade do CRP, atraso e risco de perder o registro",
+  "pergunta": "Esqueci de pagar a anuidade do CRP. Posso perder minha licença?",
+  "resposta_clara": "Não é mensalidade, é anuidade: um tributo anual obrigatório enquanto a inscrição existe. A simples falta de pagamento não cancela a inscrição e, desde a Lei 14.195/2021, atraso não suspende o registro nem impede o exercício. O risco real é financeiro e administrativo: multa, juros, notificação, cadastro de inadimplentes, protesto, dívida ativa da União e execução judicial. Quem não está atuando deve pedir cancelamento da inscrição para parar de gerar anuidade nova. Valor muda por CRP e por ano, definido em assembleia regional. Referência conferida: CRP SP pessoa física em 2026, R$ 629,63, com proposta de manter o mesmo valor em 2027. Acompanhar vencimento, parcelamento e situação no CRP da região é parte da gestão da clínica.",
+  "normas": [
+    "lei-5766-1971",
+    "lei-12514-2011"
+  ],
+  "artigos": [
+    "Lei 5.766/1971, inscrição obrigatória no CRP",
+    "Lei 12.514/2011, anuidades dos conselhos profissionais",
+    "Lei 14.195/2021, atraso não suspende registro"
+  ],
+  "sinonimos": [
+    "mensalidade cfp",
+    "mensalidade crp",
+    "anuidade crp",
+    "esqueci de pagar crp",
+    "atraso anuidade psicólogo",
+    "posso perder meu crp",
+    "perder licença psicólogo",
+    "inadimplente crp",
+    "dívida crp",
+    "valor anuidade crp sp"
+  ],
+  "ultima_conferencia": "2026-12-18"
+}

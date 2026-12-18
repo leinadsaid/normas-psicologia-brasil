@@ -49,7 +49,7 @@ python3 scripts/validar.py
 - `mcp/ferramentas.md` com as ferramentas para agentes de IA
 - `scripts/buscar.py` e `scripts/validar.py` para uso local
 
-## Normas da primeira versão
+## Normas da base atual
 
 1. Resolução CFP 010/2005, Código de Ética Profissional do Psicólogo
 2. Resolução CFP 01/2009, registro documental e prontuário
@@ -61,6 +61,11 @@ python3 scripts/validar.py
 8. Tabela de Referência Nacional de Honorários CFP e Fenapsi
 9. Resolução CFP 11/2018, revogada pela 09/2024, mantida no histórico
 10. Resolução CFP 04/2020, revogada pela 09/2024, mantida no histórico
+11. Lei 4.119/1962, formação e profissão de Psicólogo
+12. Lei 5.766/1971, Conselhos Federal e Regionais de Psicologia
+13. Lei 12.514/2011, anuidades dos conselhos profissionais
+
+Temas do dia a dia: envolvimento pessoal, anuidade e inadimplência no CRP, diferença entre psicólogo, terapeuta e psicanalista.
 
 ## Como contribuir
 

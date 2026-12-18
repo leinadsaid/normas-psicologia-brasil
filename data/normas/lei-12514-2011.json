@@ -1,0 +1,28 @@
+{
+  "id": "lei-12514-2011",
+  "orgao": "Brasil",
+  "tipo": "Lei",
+  "numero": "12.514",
+  "ano": 2011,
+  "titulo": "Anuidades dos conselhos profissionais",
+  "tema": "Anuidade",
+  "situacao": "vigente",
+  "vigencia_desde": "2011-10-28",
+  "revoga": [],
+  "revogada_por": null,
+  "resumo": "Regula contribuições devidas aos conselhos profissionais, limites, reajuste, parcelamento e cobrança.",
+  "pontos": [
+    "Anuidade é tributo obrigatório enquanto existe inscrição",
+    "Atraso não suspende registro nem impede exercício, conforme alteração da Lei 14.195/2021",
+    "Dívida pode ir para cadastro de inadimplentes, protesto, dívida ativa e execução judicial",
+    "Valor exato é definido por cada CRP em assembleia, dentro dos limites legais"
+  ],
+  "perguntas": [
+    "esqueci de pagar anuidade CRP",
+    "posso perder licença por não pagar CRP",
+    "mensalidade CFP CRP",
+    "anuidade CRP valor"
+  ],
+  "fonte_oficial": "https://www.planalto.gov.br/ccivil_03/_ato2011-2014/2011/lei/l12514.htm",
+  "ultima_conferencia": "2026-12-18"
+}
