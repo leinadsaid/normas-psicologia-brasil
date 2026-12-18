@@ -22,6 +22,12 @@ Este repositório é consulta organizada da norma oficial. Não é parecer jurí
 
 Dúvida de caso concreto vai para o CRP da região e para supervisão. Sempre confira a versão vigente na fonte oficial linkada em cada norma.
 
+## API pública
+
+Consulta hospedada pela Leinad IT em https://normas.leinadit.com/v1/saude
+
+Exemplo de busca: https://normas.leinadit.com/v1/busca?q=envolvimento%20pessoal
+
 ## Como usar
 
 Buscar na base local, sem instalar nada além do Python 3:
