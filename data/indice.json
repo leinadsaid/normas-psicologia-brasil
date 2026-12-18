@@ -1,0 +1,86 @@
+{
+  "gerado_em": "2026-12-18",
+  "total": 10,
+  "normas": [
+    {
+      "id": "cfp-010-2005",
+      "titulo": "Código de Ética Profissional do Psicólogo",
+      "orgao": "CFP",
+      "ano": 2005,
+      "tema": "Ética profissional",
+      "situacao": "vigente"
+    },
+    {
+      "id": "cfp-01-2009",
+      "titulo": "Registro documental e prontuário",
+      "orgao": "CFP",
+      "ano": 2009,
+      "tema": "Prontuário",
+      "situacao": "vigente"
+    },
+    {
+      "id": "cfp-06-2019",
+      "titulo": "Documentos psicológicos",
+      "orgao": "CFP",
+      "ano": 2019,
+      "tema": "Documentos",
+      "situacao": "vigente"
+    },
+    {
+      "id": "cfp-09-2024",
+      "titulo": "Serviços mediados por tecnologias digitais",
+      "orgao": "CFP",
+      "ano": 2024,
+      "tema": "Atendimento online",
+      "situacao": "vigente"
+    },
+    {
+      "id": "cfp-31-2022",
+      "titulo": "Avaliação psicológica e SATEPSI",
+      "orgao": "CFP",
+      "ano": 2022,
+      "tema": "Avaliação psicológica",
+      "situacao": "vigente"
+    },
+    {
+      "id": "cfp-13-2022",
+      "titulo": "Diretrizes e deveres na psicoterapia",
+      "orgao": "CFP",
+      "ano": 2022,
+      "tema": "Psicoterapia",
+      "situacao": "vigente"
+    },
+    {
+      "id": "cfp-11-2019",
+      "titulo": "Código de Processamento Disciplinar",
+      "orgao": "CFP",
+      "ano": 2019,
+      "tema": "Processo disciplinar",
+      "situacao": "vigente"
+    },
+    {
+      "id": "cfp-fenapsi-honorarios-2023",
+      "titulo": "Tabela de Referência Nacional de Honorários",
+      "orgao": "CFP e Fenapsi",
+      "ano": 2023,
+      "tema": "Honorários",
+      "situacao": "vigente"
+    },
+    {
+      "id": "cfp-11-2018",
+      "titulo": "Serviços por tecnologias da informação e da comunicação",
+      "orgao": "CFP",
+      "ano": 2018,
+      "tema": "Atendimento online",
+      "situacao": "revogada"
+    },
+    {
+      "id": "cfp-04-2020",
+      "titulo": "Serviços psicológicos por meios de tecnologia na pandemia",
+      "orgao": "CFP",
+      "ano": 2020,
+      "tema": "Atendimento online",
+      "situacao": "revogada"
+    }
+  ]
+}

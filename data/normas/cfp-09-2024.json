@@ -1,0 +1,29 @@
+{
+  "id": "cfp-09-2024",
+  "orgao": "CFP",
+  "tipo": "Resolução",
+  "numero": "09",
+  "ano": 2024,
+  "titulo": "Serviços mediados por tecnologias digitais",
+  "tema": "Atendimento online",
+  "situacao": "vigente",
+  "vigencia_desde": "2024-08-31",
+  "revoga": [
+    "cfp-11-2018",
+    "cfp-04-2020"
+  ],
+  "revogada_por": null,
+  "resumo": "Regula o exercício profissional mediado por tecnologias digitais da informação e da comunicação, incluindo atendimento online.",
+  "pontos": [
+    "Extinguiu o cadastro e-Psi",
+    "Registro ativo no CRP continua exigido",
+    "Avaliar adequação do formato online para cada caso"
+  ],
+  "perguntas": [
+    "posso atender online paciente de outro estado",
+    "preciso de cadastro e-Psi",
+    "atendimento online é permitido"
+  ],
+  "fonte_oficial": "https://site.cfp.org.br/",
+  "ultima_conferencia": "2026-12-18"
+}

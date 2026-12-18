@@ -1,0 +1,34 @@
+{
+  "id": "envolvimento-pessoal",
+  "titulo": "Envolvimento pessoal e dupla relação",
+  "pergunta": "Posso atender amigo, familiar ou pessoa com quem tenho vínculo pessoal?",
+  "resposta_clara": "A norma não traz lista de pessoas proibidas nem prazo de espera. O critério é o efeito do vínculo sobre o trabalho: se a relação pode interferir negativamente nos objetivos do serviço, é vedada. Amizade, família, negócio, sociedade, envolvimento afetivo ou sexual e contato fora da sessão entram nessa avaliação. Dúvida concreta vai para o CRP da região e para supervisão.",
+  "normas": [
+    "cfp-010-2005",
+    "cfp-13-2022"
+  ],
+  "artigos": [
+    "Código de Ética artigo 2 alínea j",
+    "Código de Ética artigo 2 alínea k",
+    "Código de Ética artigo 22",
+    "Resolução CFP 13/2022 artigo 2 inciso III",
+    "Resolução CFP 13/2022 artigo 6"
+  ],
+  "sinonimos": [
+    "envolvimento pessoal",
+    "envolvimento afetivo",
+    "vínculo pessoal",
+    "dupla relação",
+    "relação dual",
+    "atender amigo",
+    "atender familiar",
+    "atender parente",
+    "paciente conhecido",
+    "amizade com paciente",
+    "namorar paciente",
+    "relacionamento com paciente",
+    "conflito de interesse",
+    "perito conhecido"
+  ],
+  "ultima_conferencia": "2026-12-18"
+}

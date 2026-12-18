@@ -1,0 +1,25 @@
+{
+  "id": "cfp-fenapsi-honorarios-2023",
+  "orgao": "CFP e Fenapsi",
+  "tipo": "Tabela de referência",
+  "numero": "Honorários",
+  "ano": 2023,
+  "titulo": "Tabela de Referência Nacional de Honorários",
+  "tema": "Honorários",
+  "situacao": "vigente",
+  "vigencia_desde": "2023-06-01",
+  "revoga": [],
+  "revogada_por": null,
+  "resumo": "Valores de referência atualizados pelo INPC até maio de 2023, sem piso nem teto obrigatório.",
+  "pontos": [
+    "Referência nacional, não estabelece piso nem teto",
+    "Valor final é acordo entre profissional e quem solicita o serviço"
+  ],
+  "perguntas": [
+    "quanto cobrar consulta psicologia",
+    "tabela de honorários psicólogo",
+    "preço de sessão referência"
+  ],
+  "fonte_oficial": "https://site.cfp.org.br/wp-content/uploads/2023/09/tabela_dieese_fenapsi_cfp_honorarios_2023.pdf",
+  "ultima_conferencia": "2026-12-18"
+}

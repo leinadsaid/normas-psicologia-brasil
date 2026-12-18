@@ -1,0 +1,26 @@
+{
+  "id": "cfp-01-2009",
+  "orgao": "CFP",
+  "tipo": "Resolução",
+  "numero": "01",
+  "ano": 2009,
+  "titulo": "Registro documental e prontuário",
+  "tema": "Prontuário",
+  "situacao": "vigente",
+  "vigencia_desde": "2009-03-30",
+  "revoga": [],
+  "revogada_por": null,
+  "resumo": "Obrigatoriedade do registro documental dos serviços psicológicos, conteúdo, acesso do paciente e guarda.",
+  "pontos": [
+    "Registro documental obrigatório",
+    "Guarda mínima de 5 anos sob responsabilidade do psicólogo",
+    "Paciente tem acesso ao que está registrado"
+  ],
+  "perguntas": [
+    "quanto tempo guardo prontuário",
+    "paciente pode ver prontuário",
+    "o que registrar na sessão"
+  ],
+  "fonte_oficial": "https://site.cfp.org.br/",
+  "ultima_conferencia": "2026-12-18"
+}

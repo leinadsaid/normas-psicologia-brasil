@@ -1,0 +1,31 @@
+{
+  "id": "cfp-06-2019",
+  "orgao": "CFP",
+  "tipo": "Resolução",
+  "numero": "06",
+  "ano": 2019,
+  "titulo": "Documentos psicológicos",
+  "tema": "Documentos",
+  "situacao": "vigente",
+  "vigencia_desde": "2019-03-29",
+  "revoga": [
+    "cfp-15-1996",
+    "cfp-07-2003",
+    "cfp-04-2019"
+  ],
+  "revogada_por": null,
+  "resumo": "Elaboração, guarda, validade e entrega de documentos psicológicos e suas modalidades.",
+  "pontos": [
+    "Modalidades: declaração, atestado, relatório, laudo e parecer",
+    "Guarda mínima de 5 anos dos documentos e do material que os fundamentou",
+    "Documento só com fundamento no trabalho realizado"
+  ],
+  "perguntas": [
+    "quais documentos posso emitir",
+    "atestado pode ter CID",
+    "documento para escola",
+    "diferença entre laudo e relatório"
+  ],
+  "fonte_oficial": "https://site.cfp.org.br/",
+  "ultima_conferencia": "2026-12-18"
+}

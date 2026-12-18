@@ -1,0 +1,65 @@
+openapi: 3.1.0
+info:
+  title: API de Normas da Psicologia
+  version: 0.1.0
+  description: Consulta organizada de normas oficiais da Psicologia no Brasil, com fonte e vigência. Não é parecer jurídico nem supervisão clínica.
+servers:
+  - url: https://api.exemplo.leinadit.com
+    description: Servidor de exemplo do desenho aberto
+paths:
+  /v1/normas:
+    get:
+      summary: Lista normas
+      parameters:
+        - name: orgao
+          in: query
+          schema: { type: string }
+        - name: tema
+          in: query
+          schema: { type: string }
+        - name: situacao
+          in: query
+          schema: { type: string, enum: [vigente, revogada] }
+      responses:
+        '200': { description: Lista de normas }
+  /v1/normas/{id}:
+    get:
+      summary: Detalha uma norma
+      parameters:
+        - name: id
+          in: path
+          required: true
+          schema: { type: string }
+          example: cfp-09-2024
+      responses:
+        '200': { description: Norma detalhada com fonte oficial }
+        '404': { description: Norma não encontrada na base }
+  /v1/busca:
+    get:
+      summary: Busca pela dúvida em linguagem comum
+      parameters:
+        - name: q
+          in: query
+          required: true
+          schema: { type: string }
+          example: envolvimento pessoal com paciente
+      responses:
+        '200': { description: Temas e normas correspondentes com confiança e fonte }
+  /v1/temas:
+    get:
+      summary: Lista temas do dia a dia
+      responses:
+        '200': { description: Lista de temas }
+  /v1/profissionais/verificar:
+    get:
+      summary: Verifica profissional autorizado da rede contratante
+      description: Responde apenas por profissionais autorizados cadastrados no serviço hospedado. Não consulta nem replica o Cadastro Nacional.
+      parameters:
+        - name: crp
+          in: query
+          required: true
+          schema: { type: string }
+          example: 06/154805
+      responses:
+        '200': { description: Situação conferida e validade da conferência }
+        '404': { description: Profissional fora da base autorizada }
